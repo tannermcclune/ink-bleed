@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <sp-heading size="S">Ink Bleed</sp-heading>
+  <sp-body size="S" class="hint">
+    Threshold runs on temp white, then ink is copied off and the white slab is deleted.
+  </sp-body>
+
+  <div class="section">
+    <label class="field-label" for="inkColor">Ink color</label>
+    <div class="color-row">
+      <input id="inkColor" type="color" value="#1a1a1a" title="Pick color" />
+      <sp-body size="S" id="inkColorLabel" class="color-label">#1a1a1a</sp-body>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="slider-row">
+      <label for="gaussianRadius">Gaussian blur</label>
+      <span id="gaussianRadiusVal" class="value">6.0 px</span>
+    </div>
+    <input id="gaussianRadius" type="range" min="0" max="80" step="0.1" value="6" />
+  </div>
+
+  <div class="section">
+    <div class="slider-row">
+      <label for="motionDistance">Motion blur</label>
+      <span id="motionDistanceVal" class="value">18 px</span>
+    </div>
+    <input id="motionDistance" type="range" min="0" max="200" step="1" value="18" />
+  </div>
+
+  <div class="section">
+    <div class="slider-row">
+      <label for="motionAngle">Motion angle</label>
+      <span id="motionAngleVal" class="value">0°</span>
+    </div>
+    <input id="motionAngle" type="range" min="-90" max="90" step="1" value="0" />
+  </div>
+
+  <div class="section">
+    <div class="slider-row">
+      <label for="noiseAmount">Edge noise</label>
+      <span id="noiseAmountVal" class="value">12%</span>
+    </div>
+    <input id="noiseAmount" type="range" min="0" max="40" step="1" value="12" />
+  </div>
+
+  <div class="section">
+    <div class="slider-row">
+      <label for="thresholdLevel">Threshold</label>
+      <span id="thresholdLevelVal" class="value">128</span>
+    </div>
+    <input id="thresholdLevel" type="range" min="1" max="255" step="1" value="128" />
+  </div>
+
+  <div class="actions">
+    <sp-button id="btnApply" variant="cta">Apply / Rebuild</sp-button>
+  </div>
+
+  <sp-body id="status" size="S" class="status"></sp-body>
+
+  <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+body {
+  padding: 12px;
+  margin: 0;
+  color: var(--uxp-host-text-color, #ddd);
+  font-family: system-ui, sans-serif;
+}
+
+.hint {
+  opacity: 0.75;
+  margin: 4px 0 14px;
+}
+
+.section {
+  margin-bottom: 14px;
+}
+
+.field-label,
+.slider-row label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.slider-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.value {
+  font-size: 11px;
+  opacity: 0.7;
+  font-variant-numeric: tabular-nums;
+}
+
+.color-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#inkColor {
+  width: 40px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid rgba(128, 128, 128, 0.5);
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.color-label {
+  flex: 1;
+  opacity: 0.7;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.actions sp-button {
+  width: 100%;
+}
+
+.status {
+  margin-top: 12px;
+  min-height: 1.4em;
+  opacity: 0.85;
+}
+
+.status.error {
+  color: #ff6b6b;
+  opacity: 1;
+}
+
+.status.ok {
+  color: #6bcf7f;
+  opacity: 1;
+}
